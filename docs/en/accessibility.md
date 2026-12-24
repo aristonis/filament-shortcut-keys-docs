@@ -30,7 +30,7 @@ The choice is saved in the browser's local storage under the key `filament-short
 
 ## The cheatsheet
 
-The cheatsheet opens as a modal dialog. Opening it moves focus into it, `Tab` stays within it, and closing it returns focus to where it was. On the **Keyboard shortcuts** page, each table has column headers that screen readers announce but that are not shown.
+The cheatsheet opens as a modal dialog. Opening it moves focus to its filter box, `Tab` stays within it, and closing it returns focus to where it was. While it is open, the page behind it is `inert`, so neither the mouse nor a screen reader's browse mode reaches it. A filter that matches nothing is announced. On the **Keyboard shortcuts** page, each table has column headers that screen readers announce but that are not shown.
 
 ## The row cursor
 
@@ -61,4 +61,4 @@ To change the markup of the cheatsheet or the plugin's pages, you may publish th
 php artisan vendor:publish --tag="filament-shortcut-keys-views"
 ```
 
-Published views no longer receive changes from package updates.
+Published views no longer receive changes from package updates. If you published them in 1.2 or earlier, see [Upgrading](upgrading.md#a-cheatsheet-view-published-in-12-or-earlier).

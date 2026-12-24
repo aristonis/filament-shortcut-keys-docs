@@ -38,6 +38,7 @@ theme:
 nav:
   - Introduction: index.md
   - Installation: installation.md
+  - Upgrading: upgrading.md
   - Shortcuts: shortcuts.md
   - Table shortcuts: table-shortcuts.md
   - Row actions: row-actions.md
