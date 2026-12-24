@@ -137,7 +137,7 @@ Shortcuts are matched on the physical key, not on the character it types. A shor
 
 Press `?` (`Shift`+`/`) on any page to open the cheatsheet. It lists every shortcut active on the current page, grouped by set, with each shortcut's label. Press `?` again, press `Esc`, or click outside it to close it. The cheatsheet does not open while you are typing in a field.
 
-Type to filter the list. The filter looks for your text in the shortcuts' labels, ignoring case and accents, and not in the group names or the keys. While the filter has text, `?` is typed into it like any other character, and the first `Esc` clears the text instead of closing the cheatsheet. The filter is empty again the next time you open it.
+Type to filter the list. The filter looks for your text in the shortcuts' labels, ignoring case, accents and Arabic hamza and vowel marks, and not in the group names or the keys. While the filter has text, `?` is typed into it like any other character, and the first `Esc` clears the text instead of closing the cheatsheet. The filter is empty again the next time you open it.
 
 The cheatsheet opens in Filament's own modal, so it follows your panel's theme.
 
