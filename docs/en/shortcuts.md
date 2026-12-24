@@ -48,11 +48,11 @@ On every page, the header actions get single-letter shortcuts. Pressing the lett
 
 Because a single key is easy to press by accident, a header action only gets a shortcut by default when a stray press is harmless. That is the case when the action:
 
-- has a URL, so pressing it opens a page. This includes the Create, Edit and View actions of a resource that registers those pages.
+- has a URL that it opens as a page. This includes the Create, Edit and View actions of a resource that registers those pages.
 - opens a modal, because it has a modal heading, a modal description, modal content, or calls `modal()`.
 - requires confirmation through `requiresConfirmation()`.
 
-An action that does its work the moment it is clicked gets no shortcut, so one stray keystroke can never run it. To give it one anyway, [pin a letter for it in the overlay](configuration.md#pinning-and-disabling-shortcuts).
+An action that does its work the moment it is clicked gets no shortcut, so one stray keystroke can never run it. This includes an action that posts to its URL with `postToUrl()`. To give it one anyway, [pin a letter for it in the overlay](configuration.md#pinning-and-disabling-shortcuts).
 
 !!! note
     The plugin cannot tell that an action with only a form schema will open a modal without mounting the action. Such an action counts as running immediately. Give it a modal heading, or pin its letter:
@@ -71,9 +71,10 @@ A header action never gets a shortcut, and never takes a letter, when it is:
 
 - hidden, through `visible(false)`, `hidden()`, or a visibility closure that fails for the current admin,
 - disabled,
-- inside an action group.
+- inside an action group,
+- one of several actions on the page that post to the same URL, since its key could submit the wrong one.
 
-If you move header actions to a held modifier or a leader key of their own with the [`modifiers` option](configuration.md#changing-how-keys-are-pressed), every visible, enabled header action gets a shortcut, including the ones that run immediately.
+If you move header actions to a held modifier or a leader key of their own with the [`modifiers` option](configuration.md#changing-how-keys-are-pressed), every header action outside this list gets a shortcut, including the ones that run immediately.
 
 ## How letters are assigned
 
