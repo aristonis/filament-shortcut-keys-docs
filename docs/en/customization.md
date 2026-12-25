@@ -109,6 +109,8 @@ Then name the ability in the configuration file:
 
 The ability is checked as `Gate::forUser($user)->allows('manage-shortcut-keys', $panelId)`. A visitor who is not signed in is denied before the gate is asked. A `Gate::before()` callback, such as a super-admin rule, runs before every ability and can grant this one too.
 
+We recommend `Gate::define()` over a policy. Once the ability is defined, it decides, even if Laravel matches a policy to the panel ID. If you do not define it, a policy you registered with `Gate::policy('admin', ...)` decides instead, through its `manageShortcutKeys` method.
+
 You may use a closure instead. It receives the user, which may be `null`, and the panel ID:
 
 ```php
