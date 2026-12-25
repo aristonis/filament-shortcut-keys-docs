@@ -92,12 +92,14 @@ use Aristonis\FilamentShortcutKeys\Core\Contracts\MapSelector;
     ->select($type, $id, 'admin', $mapId);
 ```
 
-Each admin has one active map per panel. Selecting a map that is neither a preset of that panel nor the admin's own personal map fails with a `ModelNotFoundException`.
+Each admin has one active map per panel. Selecting a map that is neither a preset of that panel nor the admin's own personal map fails with a `ShortcutMapNotFoundException`, which is also a Laravel `ModelNotFoundException`.
 
-Both classes throw an exception that extends `Aristonis\FilamentShortcutKeys\Exceptions\ShortcutKeysException` when they refuse a change:
+Both classes throw an exception that implements `Aristonis\FilamentShortcutKeys\Exceptions\ShortcutKeysException` when they refuse a change:
 
 - `EditingLockedException` for every call in `locked` or `config` mode,
-- `InvalidCustomBindingException` for a custom binding that breaks the rules above.
+- `InvalidCustomBindingException` for a custom binding that breaks the rules above,
+- `InvalidMapEditException` for a letter outside `a` to `z`, or a target that is not written as `set:name`,
+- `ShortcutMapNotFoundException` for a map the admin cannot select.
 
 !!! warning
     Always take the owner from the authenticated user, never from request input. The type and ID decide whose map is written, so taking them from a route or form parameter would let one admin rewrite another admin's map.

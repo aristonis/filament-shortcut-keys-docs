@@ -96,12 +96,14 @@ use Aristonis\FilamentShortcutKeys\Core\Contracts\MapSelector;
     ->select($type, $id, 'admin', $mapId);
 ```
 
-يستخدم كل مشرف مجموعة واحدة في كل لوحة. واختيار مجموعة ليست من المجموعات المشتركة لتلك اللوحة ولا مجموعة المشرف الخاصة يفشل باستثناء `ModelNotFoundException`.
+يستخدم كل مشرف مجموعة واحدة في كل لوحة. واختيار مجموعة ليست من المجموعات المشتركة لتلك اللوحة ولا مجموعة المشرف الخاصة يفشل باستثناء `ShortcutMapNotFoundException`، وهو أيضًا `ModelNotFoundException` من Laravel.
 
-يرمي كلا الصنفين استثناءً يرث من `Aristonis\FilamentShortcutKeys\Exceptions\ShortcutKeysException` عندما يرفضان تغييرًا:
+يرمي كلا الصنفين استثناءً يطبّق الواجهة `Aristonis\FilamentShortcutKeys\Exceptions\ShortcutKeysException` عندما يرفضان تغييرًا:
 
 - `EditingLockedException` لكل استدعاء في وضع `locked` أو `config`،
-- `InvalidCustomBindingException` للاختصار المخصّص الذي يخالف القواعد المذكورة أعلاه.
+- `InvalidCustomBindingException` للاختصار المخصّص الذي يخالف القواعد المذكورة أعلاه،
+- `InvalidMapEditException` لحرف خارج النطاق من `a` إلى `z`، أو لهدف غير مكتوب بالصيغة `set:name`،
+- `ShortcutMapNotFoundException` لمجموعة لا يستطيع المشرف اختيارها.
 
 !!! warning
     خذ المالك دائمًا من المستخدم المصادَق عليه، ولا تأخذه أبدًا من مدخلات الطلب. فالنوع والمعرّف يحدّدان مجموعة من تُكتب، لذا فأخذهما من وسيط مسار (`route`) أو نموذج سيسمح لمشرف بإعادة كتابة مجموعة مشرف آخر.

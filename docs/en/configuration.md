@@ -83,7 +83,7 @@ The defaults avoid held modifiers on purpose. See [Shortcuts](shortcuts.md#intro
 These rules apply:
 
 - **Removing a set from the list restores its default.** It does not turn the set into single keys, so deleting a line is a safe way to undo a change.
-- **Sets with the same setting share one pool of letters**, so they never get the same key. By default, navigation and custom bindings share the `G` pool, and header actions and row actions share the single-key pool.
+- **Sets with the same setting share one pool of letters**, so they never get the same key. If you move a table key to a letter of a pool it shares, the table keeps it and the other shortcut gets another letter. By default, navigation and custom bindings share the `G` pool, and header actions and row actions share the single-key pool.
 - **A leader key is reserved among single keys**, so no single-key shortcut takes it.
 - **The table also uses `A` and `F` with `Shift` added to its setting.** By default those are `Shift`+`A` and `Shift`+`F`. No other set gets these two keys.
 - **The scheme is the same for every admin.** There is no per-admin setting.
@@ -111,7 +111,7 @@ The `authorize` option decides who may create and edit the panel's shared preset
 'authorize' => 'manage-shortcut-keys',
 ```
 
-A closure receives `?Authenticatable $user` and `string $panelId` and must return exactly `true` to grant access. Prefer a gate ability, because a closure prevents `php artisan config:cache` from working. See [Granting authoring access](customization.md#granting-authoring-access).
+A closure receives `?Authenticatable $user` and `string $panelId` and must return exactly `true` to grant access. A value of any other type, such as `true`, denies everyone and writes a warning to the log. Prefer a gate ability, because a closure prevents `php artisan config:cache` from working. See [Granting authoring access](customization.md#granting-authoring-access).
 
 ## Pinning and disabling shortcuts
 
