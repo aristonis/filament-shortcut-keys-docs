@@ -48,4 +48,4 @@ This page lists the known limitations of the current release. Most of them are d
 
 ## Public API
 
-The documented ways to work with the plugin are the plugin's `make()` and `rowActions()` methods, the configuration file, the Artisan command, and the `EditUserMap`, `SelectActiveMap` and `AuthorSystemMap` classes. Classes and interfaces marked `@internal` are not public API and may change in a minor release.
+The documented ways to work with the plugin are the plugin's `make()`, `rowActions()` and `registerNavigation()` methods, the configuration file, the Artisan command, and the `EditUserMap`, `SelectActiveMap` and `AuthorSystemMap` classes. Classes and interfaces marked `@internal` are not public API and may change in a minor release.

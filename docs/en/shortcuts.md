@@ -135,7 +135,7 @@ Shortcuts are matched on the physical key, not on the character it types. A shor
 
 ## The cheatsheet
 
-Press `?` (`Shift`+`/`) on any page to open the cheatsheet. It lists every shortcut active on the current page, grouped by set, with each shortcut's label. Press `?` again, press `Esc`, or click outside it to close it. The cheatsheet does not open while you are typing in a field.
+Press `?` (`Shift`+`/`) on any page to open the cheatsheet. It lists every shortcut active on the current page, grouped by set, with each shortcut's label. `Enter` and `Delete` are left out when no row on the page has an edit or delete action. Press `?` again, press `Esc`, or click outside it to close it. The cheatsheet does not open while you are typing in a field.
 
 Type to filter the list. The filter looks for your text in the shortcuts' labels, ignoring case, accents and Arabic hamza and vowel marks, and not in the group names or the keys. While the filter has text, `?` is typed into it like any other character, and the first `Esc` clears the text instead of closing the cheatsheet. The filter is empty again the next time you open it.
 
@@ -146,3 +146,5 @@ The cheatsheet also holds the [single-key shortcuts switch](accessibility.md#tur
 ## The Keyboard shortcuts page
 
 The plugin adds a **Keyboard shortcuts** page to the panel's navigation. It lists the shortcuts that are the same on every page for the current admin: navigation, their custom bindings, the table keys and the row action letters. Header actions change from page to page, so they only appear in the cheatsheet.
+
+To take the page out of the sidebar, see [Hiding the Keyboard shortcuts page](configuration.md#hiding-the-keyboard-shortcuts-page).

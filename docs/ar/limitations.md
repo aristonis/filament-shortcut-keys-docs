@@ -50,4 +50,4 @@
 
 ## الواجهة البرمجية العامة
 
-الطرق الموثّقة للتعامل مع الإضافة هي دالّتا الإضافة `make()` و`rowActions()`، وملف الإعدادات، وأمر Artisan، والأصناف `EditUserMap` و`SelectActiveMap` و`AuthorSystemMap`. أمّا الأصناف والواجهات (`interfaces`) الموسومة بـ `@internal` فليست واجهة برمجية عامة وقد تتغيّر في إصدار ثانوي (`minor`).
+الطرق الموثّقة للتعامل مع الإضافة هي دوال الإضافة `make()` و`rowActions()` و`registerNavigation()`، وملف الإعدادات، وأمر Artisan، والأصناف `EditUserMap` و`SelectActiveMap` و`AuthorSystemMap`. أمّا الأصناف والواجهات (`interfaces`) الموسومة بـ `@internal` فليست واجهة برمجية عامة وقد تتغيّر في إصدار ثانوي (`minor`).

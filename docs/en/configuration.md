@@ -177,6 +177,27 @@ To give a single hidden page a key instead, pin its letter in the overlay. A pin
 
 A value other than `true` or `false` throws, so an environment string such as `"false"` cannot turn the option on by mistake.
 
+## Hiding the Keyboard shortcuts page
+
+The plugin puts its **Keyboard shortcuts** page in the sidebar. To leave it out, call `registerNavigation(false)` where you register the plugin:
+
+```php
+FilamentShortcutKeysPlugin::make()
+    ->registerNavigation(false),
+```
+
+The setting is per panel. The page still opens by its URL and from the link in the cheatsheet.
+
+Like any page hidden from the sidebar, it gives up its navigation letter unless `include_hidden` is on, so another page can take `K`. To keep the letter, pin it in the overlay:
+
+```php
+'overlay' => [
+    'navigation:Aristonis\FilamentShortcutKeys\Filament\Pages\ShortcutReference' => ['letter' => 'k'],
+],
+```
+
+The **Manage shortcuts** page stays in the sidebar, because nothing else links to it.
+
 ## Caching
 
 The navigation shortcuts and custom bindings are the same on every page, so the plugin caches them in your application's default cache store. The `cache.ttl` option sets how long, in seconds, a cached keymap is kept:
