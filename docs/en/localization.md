@@ -27,10 +27,7 @@ lang/vendor/filament-shortcut-keys/
 └── fr/shortcut-keys.php
 ```
 
-Navigation labels come from your resources and pages, and header action labels from your actions, so they follow your application's own translations. Two things are not translated:
-
-- A row action on a relation manager or a table widget is labelled in the cheatsheet from its name, such as "Mark paid" for `mark_paid`. See [Row actions](row-actions.md#row-actions-on-relation-managers-and-widgets).
-- When the **Manage shortcuts** page refuses a change, for example a custom binding whose path does not start with `/`, the notification shows an English message.
+Navigation labels come from your resources and pages, and header action labels from your actions, so they follow your application's own translations. One thing is not translated: a row action on a relation manager or a table widget is labelled in the cheatsheet from its name, such as "Mark paid" for `mark_paid`. See [Row actions](row-actions.md#row-actions-on-relation-managers-and-widgets).
 
 ## Letters in other languages
 

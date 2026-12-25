@@ -27,10 +27,7 @@ lang/vendor/filament-shortcut-keys/
 └── fr/shortcut-keys.php
 ```
 
-تأتي تسميات التنقّل من مواردك وصفحاتك، وتسميات إجراءات الترويسة من إجراءاتك، فهي تتبع ترجمات تطبيقك نفسه. وهناك أمران لا يُترجمان:
-
-- إجراء الصف في `relation manager` أو `table widget` تُعطى له تسميته في ورقة الاختصارات من اسمه، مثل "Mark paid" لـ `mark_paid`. انظر [إجراءات الصفوف](row-actions.md#row-actions-on-relation-managers-and-widgets).
-- عندما ترفض صفحة **إدارة الاختصارات** تغييرًا، كاختصار مخصّص لا يبدأ مساره بـ `/`، يعرض الإشعار رسالة بالإنجليزية.
+تأتي تسميات التنقّل من مواردك وصفحاتك، وتسميات إجراءات الترويسة من إجراءاتك، فهي تتبع ترجمات تطبيقك نفسه. وهناك أمر واحد لا يُترجم: إجراء الصف في `relation manager` أو `table widget` تُعطى له تسميته في ورقة الاختصارات من اسمه، مثل "Mark paid" لـ `mark_paid`. انظر [إجراءات الصفوف](row-actions.md#row-actions-on-relation-managers-and-widgets).
 
 <a id="letters-in-other-languages"></a>
 

@@ -57,3 +57,17 @@ It affects you only if your `modifiers` put header actions, row actions, navigat
 
 - a shortcut that had `A` or `F` automatically moves to another letter,
 - a letter pinned in the overlay or saved by an admin on `A` or `F` is ignored, so choose another one.
+
+## Changes your own code saves
+
+If your code saves changes with `EditUserMap` or `AuthorSystemMap`, a letter outside `a` to `z`, or a target that is not written as `set:name`, now throws `InvalidMapEditException`. Before, the change was stored and did nothing. Check such input before you save it, or catch the exception. See [Managing bindings from code](custom-bindings.md#managing-bindings-from-code).
+
+`ShortcutKeysException` is now an interface. Code that catches it needs no change. A class of your own that extends it must implement it instead.
+
+## Your own translation of the plugin's page names
+
+This affects you only if you translated the names of the **Keyboard shortcuts** and **Manage shortcuts** pages yourself, in a script without the letters `a` to `z`. The two pages now take their letters from their English names, so the automatic letters of other pages can change once. To keep a letter, [pin it in the overlay](configuration.md#pinning-and-disabling-shortcuts).
+
+## Published views in a right-to-left panel
+
+Key combinations now read from left to right, as in `Alt` `Shift` `D`. If you published the plugin's views, your copies keep the old order. Delete them to use the plugin's own, or publish them again and repeat your changes.
