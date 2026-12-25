@@ -17,6 +17,8 @@ Every page that shows a table gets the same fixed table keys, with no configurat
 | `Enter` | Edit the cursor's row |
 | `Delete` | Delete the cursor's row, through Filament's own confirmation |
 | `Esc` | Release the cursor |
+| `Shift`+`A` | Select every row on the page. Press it again to clear them |
+| `Shift`+`F` | Open the table's filters |
 
 `Space`, `Enter`, `Delete` and [row actions](row-actions.md) act on the row under the cursor, so start the cursor with `J` or `K` first.
 
@@ -24,6 +26,8 @@ Each key needs something on the table to press:
 
 - `/` needs a searchable table.
 - `Space` needs a selection checkbox on the row, which Filament renders when the table has bulk actions.
+- `Shift`+`A` needs the checkbox above the rows, which comes with bulk actions too.
+- `Shift`+`F` needs filters. It opens them in every filter layout. When they are always visible, it moves the focus to the first one.
 - `Enter` needs a record action named `edit`, such as `EditAction`.
 - `Delete` needs a record action named `delete`, such as `DeleteAction`.
 
@@ -54,7 +58,7 @@ A page can show more than one table. The plugin detects:
 - table widgets in a page's header or footer,
 - table widgets on a dashboard.
 
-On such a page, `J` and `K` walk the rows of every table in page order. `/` and the paging keys act on the table the cursor is in. Without a cursor, `/` focuses the first table search field on the page.
+On such a page, `J` and `K` walk the rows of every table in page order. `/`, `Shift`+`A`, `Shift`+`F` and the paging keys act on the table the cursor is in. Without a cursor, `/`, `Shift`+`A` and `Shift`+`F` act on the first table on the page that has the control they need.
 
 A table placed any other way is not detected: through the page's `content()` schema, through `Livewire::make()`, or a widget placed through `getWidgetsSchemaComponents()`. Such a page gets no table keys unless it is a table page itself.
 
@@ -83,3 +87,5 @@ The table keys are named:
 | `edit` | `Enter` |
 | `delete` | `Delete` |
 | `cursor-release` | `Esc` |
+| `select-all` | `Shift`+`A` |
+| `filters` | `Shift`+`F` |

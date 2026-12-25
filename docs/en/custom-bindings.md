@@ -35,7 +35,9 @@ Pressing the key clicks the first element on the current page that matches the s
 
 ## Choosing the letter
 
-The binding takes the letter the admin entered, with these exceptions:
+The binding takes the letter the admin entered. The form [refuses a letter that would not work](customization.md#the-manage-shortcuts-page), such as one already given to another shortcut.
+
+A binding saved from code, or whose letter the overlay pinned later, is not checked:
 
 - A letter outside `a` to `z` is ignored, and the binding gets an automatic letter from its name instead.
 - A navigation shortcut whose letter is pinned or stored on the same key keeps it, and the binding loses its key, because navigation comes first in the pool.

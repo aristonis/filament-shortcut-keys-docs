@@ -67,7 +67,13 @@ In `personal` mode, every admin sees these actions on the **Manage shortcuts** p
 
 The page offers navigation shortcuts only. Header action, table and row action keys are changed by a developer through the [overlay](configuration.md#pinning-and-disabling-shortcuts).
 
-A letter outside `a` to `z` is ignored, and the shortcut keeps the letter it would otherwise have.
+The page refuses a letter that would not work, with a message under the field:
+
+- a character outside `a` to `z`,
+- a letter already given to another shortcut, by the admin or in the overlay. The message names that shortcut,
+- a [reserved key](shortcuts.md#how-letters-are-assigned).
+
+A letter another page only has automatically is accepted, and that page moves to its next free letter. **Edit preset** checks letters the same way, against that preset.
 
 ## How personal maps work
 

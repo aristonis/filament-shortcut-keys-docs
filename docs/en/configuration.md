@@ -85,6 +85,7 @@ These rules apply:
 - **Removing a set from the list restores its default.** It does not turn the set into single keys, so deleting a line is a safe way to undo a change.
 - **Sets with the same setting share one pool of letters**, so they never get the same key. By default, navigation and custom bindings share the `G` pool, and header actions and row actions share the single-key pool.
 - **A leader key is reserved among single keys**, so no single-key shortcut takes it.
+- **The table also uses `A` and `F` with `Shift` added to its setting.** By default those are `Shift`+`A` and `Shift`+`F`. No other set gets these two keys.
 - **The scheme is the same for every admin.** There is no per-admin setting.
 
 There is no `mod` token. Whether it would mean `Ctrl` or `Cmd` depends on the admin's platform, and the keymap is built on the server.

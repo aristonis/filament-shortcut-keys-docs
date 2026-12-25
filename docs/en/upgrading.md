@@ -48,3 +48,12 @@ In your copy, keep the modal's `id` and every `data-fsk-*` attribute, and the `f
 ## Your own CSS for the cheatsheet
 
 The cheatsheet's element id changed from `filament-shortcut-keys-overlay` to `filament-shortcut-keys-cheatsheet`. If your theme's CSS targets the old id, use the new one, or remove the rule if it only matched the cheatsheet to your panel's colours.
+
+## Your own shortcuts on Shift with A or F
+
+The table keys now include `Shift`+`A`, which selects every row on the page, and `Shift`+`F`, which opens the filters. With the default `modifiers` this changes nothing else.
+
+It affects you only if your `modifiers` put header actions, row actions, navigation or custom bindings on `['shift']`, or on the table's own modifiers plus `shift`, such as `['alt', 'shift']` with the table on `['alt']`. In that case:
+
+- a shortcut that had `A` or `F` automatically moves to another letter,
+- a letter pinned in the overlay or saved by an admin on `A` or `F` is ignored, so choose another one.

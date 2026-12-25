@@ -123,7 +123,7 @@ Single-key shortcuts and `G` sequences do not fire:
 - right after a shortcut clicked a control that sends a Livewire request, until the response arrives or at most about two seconds have passed. A key pressed in that window is dropped, not queued, so it cannot land on the row behind a modal that is about to open.
 - when the user has [turned off single-key shortcuts](accessibility.md#turning-off-single-key-shortcuts).
 
-Shortcuts on a held modifier, if you configure any, are only ignored during input-method composition. They fire in all the other cases.
+Shortcuts on `Ctrl`, `Alt` or `Cmd`, if you configure any, are only ignored during input-method composition. They fire in all the other cases.
 
 ## Holding a key down
 
@@ -135,7 +135,7 @@ Shortcuts are matched on the physical key, not on the character it types. A shor
 
 ## The cheatsheet
 
-Press `?` (`Shift`+`/`) on any page to open the cheatsheet. It lists every shortcut active on the current page, grouped by set, with each shortcut's label. `Enter` and `Delete` are left out when no row on the page has an edit or delete action. Press `?` again, press `Esc`, or click outside it to close it. The cheatsheet does not open while you are typing in a field.
+Press `?` (`Shift`+`/`) on any page to open the cheatsheet. It lists every shortcut active on the current page, grouped by set, with each shortcut's label. `Enter` and `Delete` are left out when no row on the page has an edit or delete action, and so are `Shift`+`A` and `Shift`+`F` when there are no checkboxes or filters. Press `?` again, press `Esc`, or click outside it to close it. The cheatsheet does not open while you are typing in a field.
 
 Type to filter the list. The filter looks for your text in the shortcuts' labels, ignoring case, accents and Arabic hamza and vowel marks, and not in the group names or the keys. While the filter has text, `?` is typed into it like any other character, and the first `Esc` clears the text instead of closing the cheatsheet. The filter is empty again the next time you open it.
 

@@ -24,9 +24,9 @@ If your application already set `aria-keyshortcuts` on a control, the plugin lea
 
 ## Turning off single-key shortcuts
 
-The cheatsheet has a **Single-key shortcuts** switch. Turning it off stops every shortcut that needs no held modifier in that browser, including the `G` sequences and the table keys, and hides their badges. Users of speech input and other assistive technology may need this, because a word they speak or a key they press can otherwise trigger a shortcut. It provides the "turn off" mechanism that WCAG success criterion 2.1.4, Character Key Shortcuts, describes.
+The cheatsheet has a **Single-key shortcuts** switch. Turning it off stops every shortcut pressed without `Ctrl`, `Alt` or `Cmd` in that browser, including the `G` sequences and the table keys, and hides their badges. Users of speech input and other assistive technology may need this, because a word they speak or a key they press can otherwise trigger a shortcut. It provides the "turn off" mechanism that WCAG success criterion 2.1.4, Character Key Shortcuts, describes.
 
-The choice is saved in the browser's local storage under the key `filament-shortcut-keys:single-keys`. When local storage is not available, such as in some private windows, shortcuts stay on. Shortcuts on a held modifier, if you [configure any](configuration.md#changing-how-keys-are-pressed), keep working when the switch is off.
+The choice is saved in the browser's local storage under the key `filament-shortcut-keys:single-keys`. When local storage is not available, such as in some private windows, shortcuts stay on. Shortcuts on `Ctrl`, `Alt` or `Cmd`, if you [configure any](configuration.md#changing-how-keys-are-pressed), keep working when the switch is off.
 
 ## The cheatsheet
 
